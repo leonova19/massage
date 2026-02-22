@@ -1,6 +1,24 @@
 (function () {
   'use strict';
 
+  // Плавное появление блоков при скролле
+  (function initScrollAnimations() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var els = document.querySelectorAll('section, .hero__content > *, .about-hero__inner, .about-approach__grid, .about-topics__grid');
+    if (!els.length) return;
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+        }
+      });
+    }, { rootMargin: '0px 0px -40px 0px', threshold: 0.05 });
+    els.forEach(function (el) {
+      el.classList.add('animate-on-scroll');
+      observer.observe(el);
+    });
+  })();
+
   // Переключатель языка RU / EE — подставляем ссылку на ту же страницу на другом языке
   (function initLangSwitcher() {
     var page = document.body.getAttribute('data-page');

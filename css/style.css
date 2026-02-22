@@ -13,6 +13,8 @@
   --font-serif: "Cormorant Garamond", Georgia, serif;
   --header-height: 56px;
   --transition: 0.25s ease;
+  --animate-duration: 0.6s;
+  --animate-ease: cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
 /* --- Reset & base --- */
@@ -24,6 +26,59 @@
 html {
   scroll-behavior: smooth;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-on-scroll,
+  .animate-hero,
+  .animate-delay-1,
+  .animate-delay-2,
+  .animate-delay-3 { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+
+/* --- Плавные анимации появления --- */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity var(--animate-duration) var(--animate-ease), transform var(--animate-duration) var(--animate-ease);
+}
+
+.animate-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-delay-1 { transition-delay: 0.1s; }
+.animate-delay-2 { transition-delay: 0.2s; }
+.animate-delay-3 { transition-delay: 0.25s; }
+.animate-delay-4 { transition-delay: 0.35s; }
+
+.animate-hero {
+  opacity: 0;
+  transform: translateY(16px);
+  animation: fadeInUp 0.8s var(--animate-ease) forwards;
+}
+
+.animate-hero.hero__tagline { animation-delay: 0.15s; }
+.animate-hero.hero__title { animation-delay: 0.25s; }
+.animate-hero.hero__types { animation-delay: 0.4s; }
+.animate-hero.hero__cta { animation-delay: 0.55s; }
 body {
   margin: 0;
   font-family: var(--font-sans);
@@ -281,13 +336,15 @@ button {
   transition:
     background var(--transition),
     border-color var(--transition),
-    color var(--transition);
+    color var(--transition),
+    transform 0.3s var(--animate-ease);
 }
 
 .hero__cta:hover {
   background: var(--color-white);
   color: var(--color-accent);
   border-color: var(--color-white);
+  transform: translateY(-2px);
 }
 
 /* --- Page content (inner pages) --- */
@@ -767,6 +824,12 @@ button {
   overflow: hidden;
   box-shadow: 0 4px 24px rgba(74, 69, 64, 0.08);
   border: 1px solid var(--color-border);
+  transition: transform 0.4s var(--animate-ease), box-shadow 0.4s var(--animate-ease);
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(74, 69, 64, 0.12);
 }
 
 .service-card__title {
@@ -1177,12 +1240,13 @@ button {
   border-radius: 12px;
   border: 1px solid var(--color-border);
   box-shadow: 0 2px 16px rgba(74, 69, 64, 0.06);
-  transition: box-shadow var(--transition), border-color var(--transition);
+  transition: box-shadow 0.35s var(--animate-ease), border-color var(--transition), transform 0.35s var(--animate-ease);
 }
 
 .about-approach__card:hover {
   box-shadow: 0 6px 24px rgba(74, 69, 64, 0.1);
   border-color: rgba(184, 168, 152, 0.35);
+  transform: translateY(-2px);
 }
 
 .about-approach__label {
@@ -1235,11 +1299,12 @@ button {
   background: #f5f2ee;
   border-radius: 16px;
   border: none;
-  transition: box-shadow var(--transition);
+  transition: box-shadow 0.35s var(--animate-ease), transform 0.35s var(--animate-ease);
 }
 
 .about-topics__card:hover {
   box-shadow: 8px 8px 18px rgba(184, 168, 152, 0.2), -8px -8px 18px rgba(255, 252, 248, 0.9);
+  transform: translateY(-2px);
 }
 
 .about-topics__icon-wrap {
