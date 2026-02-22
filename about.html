@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Обо мне — Массаж</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+  <div class="lang-switcher" aria-label="Выбор языка">
+    <a href="about.html" id="lang-ru" class="lang-switcher__item lang-switcher__item--active">RU</a>
+    <a href="#" id="lang-et" class="lang-switcher__item">EE</a>
+  </div>
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="nav__link">Главная</a>
+      <a href="services.html" class="nav__link">Услуги</a>
+      <a href="cabinet.html" class="nav__link">Кабинет</a>
+      <a href="about.html" class="nav__link nav__link--active">Обо мне</a>
+      <a href="contacts.html" class="nav__link">Контакты</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <div class="page-content page-content--about">
+      <!-- 1) Первый экран: фото + короткий текст -->
+      <section class="about-hero section section--dark" aria-labelledby="about-hero-title">
+        <div class="container about-hero__inner">
+          <div class="about-hero__image" role="img" aria-label="Фото мастера"></div>
+          <div class="about-hero__content">
+            <h1 id="about-hero-title" class="about-hero__title">Елизавета — профессиональный массажист</h1>
+            <p class="about-hero__text">Я подбираю технику индивидуально с учётом ваших задач, состояния мышц и общего самочувствия.
+
+              Работаю с восстановительным, расслабляющим, спортивным и оздоровительным массажем, а также с целенаправленной проработкой зон напряжения.
+              
+              Моя цель — помочь телу восстановиться, снять напряжение и вернуть ощущение лёгкости и баланса.
+              
+              Принимаю мужчин и женщин, уделяя особое внимание комфорту и безопасности во время процедуры
+              </p>
+           
+          </div>
+        </div>
+      </section>
+
+      <!-- 2) Мой подход — карточки в одну строку -->
+      <section class="about-approach section section--light" aria-labelledby="about-approach-title">
+        <div class="container">
+          <h2 id="about-approach-title" class="section__title">Мой подход</h2>
+          <div class="about-approach__grid">
+            <div class="about-approach__card">
+              <span class="about-approach__label">Индивидуально</span>
+              <p class="about-approach__text">Техника и интенсивность подбираются под ваше состояние и запрос</p>
+            </div>
+            <div class="about-approach__card">
+              <span class="about-approach__label">Комфорт</span>
+              <p class="about-approach__text">Вы всегда можете попросить сильнее или мягче</p>
+            </div>
+            <div class="about-approach__card">
+              <span class="about-approach__label">Результат</span>
+              <p class="about-approach__text">Работаем не «по шаблону», а по задачам тела</p>
+            </div>
+            <div class="about-approach__card">
+              <span class="about-approach__label">Деликатность</span>
+              <p class="about-approach__text">Уважение к границам и спокойная атмосфера</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3) С чем я работаю — карточки с иконками -->
+      <section class="about-topics section" aria-labelledby="about-topics-title">
+        <div class="container">
+          <h2 id="about-topics-title" class="about-topics__title">С чем я работаю</h2>
+          <div class="about-topics__grid">
+            <div class="about-topics__card">
+              <div class="about-topics__icon-wrap">
+                <svg class="about-topics__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <ellipse cx="12" cy="7" rx="4" ry="3.5"/><path d="M8 10v8M16 10v8M8 14h8M10 10c0-1 .5-2 2-2s2 1 2 2"/>
+                </svg>
+              </div>
+              <p class="about-topics__card-text">Напряжение в спине и шее</p>
+            </div>
+            <div class="about-topics__card">
+              <div class="about-topics__icon-wrap">
+                <svg class="about-topics__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 20c-2 0-3.5-1.5-3.5-3.5S10 13 12 13s3.5 1.5 3.5 3.5S14 20 12 20zM12 11c-2 0-3.5-1.5-3.5-3.5S10 4 12 4s3.5 1.5 3.5 3.5S14 11 12 11zM8 14c1-1 2-2 2-3M16 14c-1-1-2-2-2-3M10 10c.5-.5 1.5-1 2-1s1.5.5 2 1"/>
+                </svg>
+              </div>
+              <p class="about-topics__card-text">Стресс и усталость</p>
+            </div>
+            <div class="about-topics__card">
+              <div class="about-topics__icon-wrap">
+                <svg class="about-topics__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="6" cy="12" r="3"/><circle cx="18" cy="12" r="3"/><path d="M9 12h6"/>
+                </svg>
+              </div>
+              <p class="about-topics__card-text">Восстановление после спорта</p>
+            </div>
+            <div class="about-topics__card">
+              <div class="about-topics__icon-wrap">
+                <svg class="about-topics__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 6c-2.2 0-4 1.8-4 4s1.8 4 4 4 4-1.8 4-4-1.8-4-4-4zm0 8c2.2 0 4-1.8 4-4s-1.8-4-4-4-4 1.8-4 4 1.8 4 4 4zM8 10C6 10 4 11.5 4 14c0 2 1.5 4 4 4M16 10c2 0 4 1.5 4 4c0 2-1.5 4-4 4"/>
+                </svg>
+              </div>
+              <p class="about-topics__card-text">Зажатость мышц и «тяжесть» в теле</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__copy">© Все права защищены</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

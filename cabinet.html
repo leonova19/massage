@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кабинет — Массаж</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="cabinet">
+  <div class="lang-switcher" aria-label="Выбор языка">
+    <a href="cabinet.html" id="lang-ru" class="lang-switcher__item lang-switcher__item--active">RU</a>
+    <a href="#" id="lang-et" class="lang-switcher__item">EE</a>
+  </div>
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="nav__link">Главная</a>
+      <a href="services.html" class="nav__link">Услуги</a>
+      <a href="cabinet.html" class="nav__link nav__link--active">Кабинет</a>
+      <a href="about.html" class="nav__link">Обо мне</a>
+      <a href="contacts.html" class="nav__link">Контакты</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <div class="page-content page-content--cabinet">
+      <section class="cabinet-intro section section--dark" aria-labelledby="cabinet-intro-title">
+        <div class="container container--narrow">
+          <h1 id="cabinet-intro-title" class="cabinet-intro__title">Атмосфера спокойствия и комфорта</h1>
+          <p class="cabinet-intro__lead">Каждая деталь кабинета создана для того, чтобы вы могли отпустить напряжение и погрузиться в состояние глубокого расслабления</p>
+        </div>
+      </section>
+
+      <section class="cabinet-gallery" aria-label="Кабинет">
+        <div class="cabinet-cards">
+          <article class="cabinet-card" role="img" aria-label="Пространство для расслабления">
+            <div class="cabinet-card__overlay"></div>
+            <div class="cabinet-card__content">
+              <h2 class="cabinet-card__title">Пространство для расслабления</h2>
+              <p class="cabinet-card__text">Уютный кабинет с мягким светом и тишиной — каждая деталь для вашего комфорта и восстановления</p>
+            </div>
+          </article>
+
+          <article class="cabinet-card" role="img" aria-label="Профессиональная кушетка">
+            <div class="cabinet-card__overlay"></div>
+            <div class="cabinet-card__content">
+              <h2 class="cabinet-card__title">Профессиональная кушетка</h2>
+              <p class="cabinet-card__text">Правильная поддержка тела и максимальный комфорт даже при длительных процедурах</p>
+            </div>
+          </article>
+
+          <article class="cabinet-card" role="img" aria-label="Профессиональные масла">
+            <div class="cabinet-card__overlay"></div>
+            <div class="cabinet-card__content">
+              <h2 class="cabinet-card__title">Профессиональные масла</h2>
+              <p class="cabinet-card__text">Качественные масла питают кожу, обеспечивают плавность движений и усиливают эффект</p>
+            </div>
+          </article>
+
+          <article class="cabinet-card" role="img" aria-label="Душ и комфорт">
+            <div class="cabinet-card__overlay"></div>
+            <div class="cabinet-card__content">
+              <h2 class="cabinet-card__title">Душ и комфорт</h2>
+              <p class="cabinet-card__text">После сеанса — душ, чистые полотенца и всё необходимое для вашего удобства</p>
+            </div>
+          </article>
+
+          <article class="cabinet-card" role="img" aria-label="Освещение">
+            <div class="cabinet-card__overlay"></div>
+            <div class="cabinet-card__content">
+              <h2 class="cabinet-card__title">Освещение</h2>
+              <p class="cabinet-card__text">Мягкий приглушённый свет создаёт уют и помогает телу перейти в режим восстановления</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__copy">© Все права защищены</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
